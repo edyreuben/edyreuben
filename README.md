@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Reuben Edidiong 👋
 
-<!--
-**edyreuben/edyreuben** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst** in Lagos, Nigeria · Power BI · SQL · Python · Google BigQuery · Looker Studio
 
-Here are some ideas to get you started:
+I build KPI and management reporting, validate data before it reaches decision-makers, and automate the boring parts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Cut recurring-report turnaround by up to **95%** with governed Looker Studio KPI dashboards (Kunda Kids, edtech)
+- Reduced manual report preparation by **94%** with Power BI + Power Query M across **306 sites** (Achieving Health Nigeria Initiative)
+- Built a **Python anomaly-detection** routine that flags outliers before leadership reporting
+- Automate JSON/API data processing with **Python (Pandas, NumPy)** and **n8n**
+
+**Tools:** Power BI (DAX, Power Query M) · SQL (CTEs, window functions) · Google BigQuery · Python (Pandas, NumPy) · Looker Studio · Excel · n8n · KoboCollect
+
+📫 [LinkedIn](https://www.linkedin.com/in/reubenedidiong/) · [CV site](https://edidiongreuben.cv)
