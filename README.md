@@ -11,4 +11,4 @@ I build KPI and management reporting, validate data before it reaches decision-m
 
 **Tools:** Power BI (DAX, Power Query M) · SQL (CTEs, window functions) · Google BigQuery · Python (Pandas, NumPy) · Looker Studio · Excel · n8n · KoboCollect
 
-📫 [LinkedIn](https://www.linkedin.com/in/reubenedidiong/) · [CV site](https://edidiongreuben.cv)
+📫 [LinkedIn](https://www.linkedin.com/in/reubenedidiong/) · [CV](https://github.com/edyreuben/edyreuben/blob/main/CV.md) · [Email](mailto:edidiongreuben@gmail.com)
